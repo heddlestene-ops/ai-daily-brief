@@ -1,195 +1,418 @@
 {
   "date": "2026-12-22",
-  "generated_at": "2026-12-22 20:53",
-  "scanned_count": 40,
-  "top3": [
-    "Anthropic发布Claude 5.6并收紧AI研究用途",
-    "美国国会通过多项AI芯片出口管制法案",
-    "GPT-Ada被用于推进宇宙学与标准模型研究"
-  ],
-  "items": [
+  "generated_at": "2026-12-22 21:05",
+  "channels": [
     {
-      "category": "模型发布",
-      "title": "Anthropic发布Claude Opus 5.6与Sonnet 5.6",
-      "summary": "Anthropic推出Claude Opus 5.6和Sonnet 5.6，官方定位为面向编码与专业工作的升级模型，价格维持不变，并增强了3D能力。与此同时，Anthropic收紧模型参与部分AI研究的权限，引发社区对科研可用性与安全边界的讨论。",
-      "highlights": [
-        "发布Claude Opus 5.6与Sonnet 5.6",
-        "价格维持不变，并限制部分AI研究用途"
+      "id": "ai",
+      "name": "AI 与科技前沿",
+      "icon": "🤖",
+      "scanned_count": 32,
+      "top3": [
+        "Anthropic发布两款Claude 5.6模型，定价不变",
+        "OpenAI推出Voyager计划，为GPT-Ada招募测试伙伴",
+        "美国国会将三项芯片出口管制法案送交总统"
       ],
-      "sources": [
+      "items": [
         {
-          "name": "Simon Willison",
-          "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
-          "lang": "EN"
+          "category": "模型发布",
+          "title": "Anthropic发布Claude Opus 5.6与Sonnet 5.6",
+          "summary": "Anthropic发布Claude Opus 5.6与Sonnet 5.6，两款模型定价均与前代相同。Opus 5.6以最高推理力度在Artificial Analysis智能指数中获得65分。发布前，Anthropic已扩大对模型协助部分人工智能研究的限制。",
+          "highlights": [
+            "Opus 5.6较该榜单此前最高分模型Fable 5.2高3分，单任务成本不到后者的一半。",
+            "两款模型的三维任务能力有所增强，发布同时为订阅用户提供假期用量额度翻倍和免费重置。"
+          ],
+          "sources": [
+            {
+              "name": "Simon Willison",
+              "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+              "lang": "EN"
+            },
+            {
+              "name": "Simon Willison",
+              "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+              "lang": "EN"
+            },
+            {
+              "name": "TechCrunch AI",
+              "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+              "lang": "EN"
+            },
+            {
+              "name": "The Verge AI",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+              "lang": "EN"
+            }
+          ]
         },
         {
-          "name": "Simon Willison",
-          "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-          "lang": "EN"
+          "category": "行业与商业",
+          "title": "OpenAI推出Voyager计划，为尚未公开发布的GPT-Ada招募测试伙伴",
+          "summary": "OpenAI推出面向企业和研究人员的Voyager计划，并为尚未公开发布的GPT-Ada征集测试伙伴。两篇预印本介绍了该模型在物理研究中的用途，OpenAI也披露了用它制作两款游戏的案例。",
+          "highlights": [
+            "两篇预印本分别涉及加速膨胀宇宙建模和推进标准模型实时模拟。",
+            "OpenAI称两周内制作了两款游戏，一款与原影片创作者合作改编，另一款从零开发。"
+          ],
+          "sources": [
+            {
+              "name": "少数派",
+              "url": "https://sspai.com/post/121210",
+              "lang": "ZH"
+            },
+            {
+              "name": "TechCrunch AI",
+              "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+              "lang": "EN"
+            },
+            {
+              "name": "OpenAI News",
+              "url": "https://openai.com/index/voyager",
+              "lang": "EN"
+            },
+            {
+              "name": "OpenAI News",
+              "url": "https://openai.com/index/gpt-ada-physics",
+              "lang": "EN"
+            },
+            {
+              "name": "OpenAI News",
+              "url": "https://openai.com/index/next-generation-game-development",
+              "lang": "EN"
+            }
+          ]
         },
         {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-          "lang": "EN"
+          "category": "行业与商业",
+          "title": "美国国会将三项芯片出口管制法案送交总统",
+          "summary": "在英伟达安全事件后，美国国会将包含三项芯片出口管制法案的立法包送交总统。众议院以331票赞成、0票反对通过该立法包。报道所述进展是法案已送交总统，未提及签署结果。",
+          "highlights": [
+            "众议院表决结果为331比0。",
+            "立法包包括AI OVERWATCH Act、MATCH Act和Chip Act。"
+          ],
+          "sources": [
+            {
+              "name": "The Verge AI",
+              "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+              "lang": "EN"
+            }
+          ]
         },
         {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-          "lang": "EN"
-        }
-      ]
-    },
-    {
-      "category": "行业与商业",
-      "title": "OpenAI推出Voyager计划，开放前沿能力合作",
-      "summary": "OpenAI宣布Voyager计划，为企业和研究人员提供接触下一阶段AI能力的机会，目标是解决长期存在的问题并实现此前难以完成的成果。该计划显示，OpenAI正通过合作伙伴和科研机构扩大新模型能力的验证与应用范围。",
-      "highlights": [
-        "面向企业与研究人员开放合作",
-        "目标是解决长期问题并探索新的AI能力"
-      ],
-      "sources": [
-        {
-          "name": "少数派",
-          "url": "https://sspai.com/post/121210",
-          "lang": "ZH"
+          "category": "行业与商业",
+          "title": "Meta推出Muse Network，支持不同用户的智能体协作",
+          "summary": "Meta推出Muse Network，让不同用户的Muse智能体可以围绕共同目标沟通和协作。个人Muse可连接家人、朋友或同事的Muse，在后台交换信息、协调事项，让相关双方同步信息。",
+          "highlights": [
+            "协作可跨不同用户的个人Muse进行。",
+            "智能体可以在后台交换信息，并围绕共享目标协调。"
+          ],
+          "sources": [
+            {
+              "name": "The Verge AI",
+              "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+              "lang": "EN"
+            }
+          ]
         },
         {
-          "name": "OpenAI News",
-          "url": "https://openai.com/index/voyager",
-          "lang": "EN"
-        }
-      ]
-    },
-    {
-      "category": "行业与商业",
-      "title": "GPT-Ada被用于推进宇宙学与标准模型研究",
-      "summary": "两篇预印本介绍了GPT-Ada在基础物理中的应用：研究人员利用它对加速膨胀宇宙进行建模，并推进标准模型的实时模拟。OpenAI同时寻求合作伙伴测试这一尚未正式发布的模型，显示其正尝试将前沿模型投入复杂科研任务。",
-      "highlights": [
-        "用于加速膨胀宇宙建模",
-        "推进标准模型的实时模拟"
-      ],
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-          "lang": "EN"
+          "category": "模型发布",
+          "title": "OpenAI发布面向网络安全防御的新模型",
+          "summary": "在收到企业客户的投诉后，OpenAI为网络安全专业人员放宽模型使用限制，并推出一款新的网络安全模型。该模型面向防御人员，目标是帮助他们更快为自身系统修补漏洞。",
+          "highlights": [
+            "此次使用限制调整面向网络安全专业人员。",
+            "新模型的定位是协助防御人员加快系统修补。"
+          ],
+          "sources": [
+            {
+              "name": "TechCrunch AI",
+              "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+              "lang": "EN"
+            }
+          ]
         },
         {
-          "name": "OpenAI News",
-          "url": "https://openai.com/index/gpt-ada-physics",
-          "lang": "EN"
+          "category": "开源与工具",
+          "title": "Datasette Files插件支持文件存储与批量建行",
+          "summary": "Datasette Files为Datasette增加文件存储和管理功能。文件可附到现有数据行，也可在批量上传时为每个文件自动创建一行。存储位置可选数据库中的二进制对象表、本地文件系统或由插件接入的对象存储。",
+          "highlights": [
+            "支持给现有数据行添加附件，也支持批量上传时逐文件建行。",
+            "可通过datasette-files-s3等插件接入对象存储。"
+          ],
+          "sources": [
+            {
+              "name": "Simon Willison",
+              "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "行业与商业",
+          "title": "谷歌回应撤下有关AI搜索与流量下降的博文",
+          "summary": "谷歌云一篇涉及人工智能搜索与网站流量下降的博文被删除。谷歌将此归因于编辑失误，称博文的表述范围过宽，未反映搜索团队的官方指引。这一回应区分了谷歌云博文与搜索团队的正式口径。",
+          "highlights": [
+            "被删除的博文由谷歌云发布。",
+            "谷歌称博文表述过宽，不代表搜索团队的官方指引。"
+          ],
+          "sources": [
+            {
+              "name": "TechCrunch AI",
+              "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "行业与商业",
+          "title": "Instinct获准在购物推荐中接入亚马逊商品",
+          "summary": "Instinct与亚马逊达成合作，获准在其人工智能助手的购物推荐中展示亚马逊商品。据报道，这是首个获亚马逊批准的第三方个人人工智能购物助手集成。此前，亚马逊曾阻止包括Meta Muse在内的其他智能体在其平台购物。",
+          "highlights": [
+            "合作允许Instinct在商品推荐中纳入亚马逊商品。",
+            "Meta Muse是此前被亚马逊阻止在其平台购物的智能体之一。"
+          ],
+          "sources": [
+            {
+              "name": "The Verge AI",
+              "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+              "lang": "EN"
+            }
+          ]
         }
       ]
     },
     {
-      "category": "行业与商业",
-      "title": "OpenAI称GPT-Ada已用于两周开发两款游戏",
-      "summary": "OpenAI披露，团队使用GPT-Ada在两周内完成两款游戏开发：与电影制作团队合作改编CRITTERZ，并从零开始制作Bite Size Town。案例重点展示模型在游戏开发流程中的参与程度，但候选信息未披露具体人员分工或产品商业化情况。",
-      "highlights": [
-        "两周内完成两款游戏开发",
-        "包括CRITTERZ改编和Bite Size Town原创项目"
+      "id": "dev",
+      "name": "开源与开发者生态",
+      "icon": "🛠️",
+      "scanned_count": 33,
+      "top3": [
+        "Git 2.98 加快向大型仓库推送",
+        "GitHub 新增 SARIF 处理完成通知",
+        "HN 增设非 AI 首页的提议获 467 分"
       ],
-      "sources": [
+      "items": [
         {
-          "name": "OpenAI News",
-          "url": "https://openai.com/index/next-generation-game-development",
-          "lang": "EN"
+          "category": "开源项目",
+          "title": "Git 2.98 改善大型仓库推送和对象共享性能",
+          "summary": "Git 2.98 加快了向大型仓库推送的速度，并改善了通过 alternates 机制共享对象的仓库的性能。这两项改进分别面向大型仓库的推送操作和共享对象的仓库配置。与此同时，Git 项目也在为 3.0 做准备。",
+          "highlights": [
+            "加快向大型仓库推送的速度",
+            "改善通过 alternates 共享对象的仓库的性能"
+          ],
+          "sources": [
+            {
+              "name": "The GitHub Blog",
+              "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "工具与平台",
+          "title": "GitHub 新增 SARIF 上传处理完成通知",
+          "summary": "GitHub 代码扫描新增 Webhook，在 SARIF 上传的处理结束时发送完成事件。依赖扫描结果的自动化流程可订阅该事件，无需反复轮询 API 来确认处理是否结束。通知对应的是代码扫描的处理完成时点，而非文件上传时点。",
+          "highlights": [
+            "事件名称为 code_scanning_analysis",
+            "可用完成事件代替 API 轮询"
+          ],
+          "sources": [
+            {
+              "name": "GitHub Changelog",
+              "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "社区热议",
+          "title": "Hacker News 用户提议增设非 AI 首页",
+          "summary": "一位 Hacker News 用户提议增设一个首页入口，过滤与人工智能相关的讨论，让希望浏览其他主题的读者看到更多样的内容。提议是在现有首页之外增加一个选择。该讨论获得 467 分，共有 197 条评论。",
+          "highlights": [
+            "提议增设一个过滤 AI 话题的首页",
+            "讨论获得 467 分、197 条评论"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=51004044",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "工程实践",
+          "title": "多层生产环境中的错误页来源排查对照表",
+          "summary": "同一个 503 状态码可能由 CDN、负载均衡器、缓存、Web 服务器或应用返回，单凭状态码无法确定应先查哪一层。作者运行了四种常见组件来建立对照表，帮助排障人员根据错误页识别响应来源，缩小排查范围。",
+          "highlights": [
+            "对照涉及 nginx、Apache、Varnish、HAProxy 和 CDN",
+            "测试版本包括 Apache 2.4、nginx 1.29、Varnish 7.7 和 HAProxy 3.2"
+          ],
+          "sources": [
+            {
+              "name": "DEV Community",
+              "url": "https://dev.to/webpixie/which-server-sent-this-error-page-a-lookup-table-for-nginx-apache-varnish-haproxy-and-cdns-5308",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "社区热议",
+          "title": "Hacker News 用户讨论取消订阅及 Claude Code 替代方案",
+          "summary": "一位用户以近期对数学、研究、生物和安全相关用途的限制为由，表示将取消 Anthropic Max 订阅。另一位用户则表示近期的防护规则调整影响了其对模型编写安全代码的信任，并向社区询问替代工具、计费方式及代理运行框架。",
+          "highlights": [
+            "取消订阅帖获得 599 分、158 条评论",
+            "替代方案讨论获得 543 分，提问涉及订阅制与按令牌计费"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=51002983",
+              "lang": "EN"
+            },
+            {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=51002896",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "工具与平台",
+          "title": "GitHub 将默认启用议题时间线公开预览",
+          "summary": "GitHub 将在网站的所有套餐中默认启用聚焦版议题时间线的公开预览，并在接下来一周内逐步覆盖所有用户。公告称，新时间线会加载更多评论和关键更新，同一则更新还提到了议题的草稿状态。",
+          "highlights": [
+            "公开预览将对所有套餐默认启用",
+            "变更将在接下来一周内逐步覆盖所有用户"
+          ],
+          "sources": [
+            {
+              "name": "GitHub Changelog",
+              "url": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "工具与平台",
+          "title": "博世推出支持本地和远程访问的热泵 API",
+          "summary": "博世推出面向热泵的官方 API，提供本地访问和远程访问两种方式，并给出了开发者门户。对需要集成热泵的开发者而言，这次发布的看点是两类访问方式都获得了官方接口支持。相关消息在 Hacker News 获得 38 分和 11 条评论。",
+          "highlights": [
+            "官方 API 同时支持本地访问和远程访问",
+            "Hacker News 讨论获得 38 分、11 条评论"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News",
+              "url": "https://developer.bosch-homecomfortgroup.com/",
+              "lang": "EN"
+            }
+          ]
         }
       ]
     },
     {
-      "category": "行业与商业",
-      "title": "OpenAI放宽网络安全专业人士模型使用限制",
-      "summary": "面对企业用户反馈，OpenAI发布新的网络安全模型，旨在帮助防御方更快修补系统漏洞，并放宽相关模型对网络安全专业人员的使用限制。此举反映出AI公司正尝试在高风险能力管理与企业安全需求之间寻找更具实用性的平衡。",
-      "highlights": [
-        "推出面向网络安全防御的新模型",
-        "目标是加快系统漏洞修补"
+      "id": "valorant",
+      "name": "无畏契约职业赛事",
+      "icon": "🎯",
+      "scanned_count": 26,
+      "top3": [
+        "EDward Gaming启用Rossy、iamgrq、yosemite",
+        "GAM被曝引入KillerS与Suka备战VCT 2027",
+        "WBG官宣BABYBAY与Razziss加入"
       ],
-      "sources": [
+      "items": [
         {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-          "lang": "EN"
-        }
-      ]
-    },
-    {
-      "category": "行业与商业",
-      "title": "美国国会将三项AI芯片出口管制法案送交总统",
-      "summary": "美国国会通过并将三项芯片出口管制法案送交总统，包括AI OVERWATCH Act、MATCH Act和Chip相关法案。候选信息称，相关立法是在英伟达安全丑闻后推进的，最终众议院以331比0的表决结果通过这组法案。",
-      "highlights": [
-        "涉及AI OVERWATCH Act和MATCH Act等法案",
-        "众议院表决结果为331比0"
-      ],
-      "sources": [
+          "category": "转会与阵容",
+          "title": "EDward Gaming重组阵容，Rossy等三人加入",
+          "summary": "EDward Gaming宣布阵容进入新阶段，Rossy、iamgrq与yosemite加入，原有夺冠核心则有三人离队。此次变动涉及六个名额，显示队伍进行了大幅阵容重组。",
+          "highlights": [
+            "Rossy、iamgrq、yosemite加入EDward Gaming",
+            "队伍三人加入、三人离队"
+          ],
+          "sources": [
+            {
+              "name": "VLR.gg",
+              "url": "https://www.vlr.gg/804672/edward-gaming-ushers-in-new-era-with-rossy-iamgrq-yosemite",
+              "lang": "EN"
+            }
+          ]
+        },
         {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-          "lang": "EN"
-        }
-      ]
-    },
-    {
-      "category": "行业与商业",
-      "title": "Meta让Muse智能体彼此协作并共享信息",
-      "summary": "Meta为Muse智能体增加相互通信和协作能力，并推出Muse Network。用户可以让自己的Muse连接家人、朋友或同事的Muse，使不同智能体围绕共同目标在后台协调并交换信息，探索个人AI从单体助手向多智能体网络演进。",
-      "highlights": [
-        "Muse智能体可相互通信和协作",
-        "Muse Network支持连接不同用户的Muse"
-      ],
-      "sources": [
+          "category": "转会与阵容",
+          "title": "GAM被曝将引入KillerS与Suka",
+          "summary": "Sheep Esports援引消息人士称，KillerS与Suka均有望加入GAM Esports，参加2027赛季VCT。两条报道均指向GAM的阵容补强，目前相关内容仍属于消息源披露。",
+          "highlights": [
+            "KillerS被曝将加入GAM Esports",
+            "Suka被曝将参加GAM 2027赛季VCT"
+          ],
+          "sources": [
+            {
+              "name": "Sheep Esports",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaFA0OFVsdGlVQmxQTEM0U3VlNFUzSk00djNxN3Z5RktueUpocjdULVNnal9VY1VmUXVFRERLX1R4VkhOaXBoenNqbFFlcEhrMndyVk5EeC0zSHRKd3FqeGVCdlEzWFFzX2lDSTAwSE1fbWxVNldrUFN2Y0NvMTJxbmZxaU9jMmpsTURoZkV5MXdDY2VxY0Q0NU04bEU?oc=5",
+              "lang": "EN"
+            },
+            {
+              "name": "Sheep Esports",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ2ZSVEZ6b19iQzdxd0ExRGJ5dEZBU3M0RUNPSXVDaE9HWnlxdlViQWtYaHN1dVJGeXE5WG04Vjg5Y0Rva2hWRDJFNVh1cnhCTWtKUDk2cm5IRWUxN2RLYjV4R0JyVDZtS29IWXFvUmw2eUdYM1JtTEprM1F1RzNSWTdsM0tRSmJqUlkwdnAtQzlvbDVHTTRGRDhDblNjZ2M3SHc?oc=5",
+              "lang": "EN"
+            }
+          ]
+        },
         {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-          "lang": "EN"
-        }
-      ]
-    },
-    {
-      "category": "模型发布",
-      "title": "WALL-B具身模型尝试以模型能力驱动机器人形态",
-      "summary": "量子位报道称，WALL-B具身通用模型用于支撑复杂机器人任务，并提出由模型能力反向影响硬件设计的思路。候选信息将其概括为一套模型产生三种机器人，体现具身智能从单一设备适配向通用模型与多种硬件协同发展的探索。",
-      "highlights": [
-        "WALL-B被定位为具身通用模型",
-        "一套模型对应三种机器人形态"
-      ],
-      "sources": [
+          "category": "转会与阵容",
+          "title": "WBG官宣BABYBAY与Razziss加入",
+          "summary": "WBG宣布引进BABYBAY与Razziss，两名选手将代表队伍出战2027赛季VCT CN。该引援由5EPlay与VLR.gg同时报道，成为WBG新赛季阵容调整的重要动作。",
+          "highlights": [
+            "BABYBAY与Razziss加入WBG",
+            "两人将出战2027赛季VCT CN"
+          ],
+          "sources": [
+            {
+              "name": "5EPlay",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ra1cxTlMxWm5PbHNFSURVNmpGYlJVN2U2WGcyQ0tiNkRqUDVnQXltSGNjNlZGeDdGckJCcFpLMmZUOEt5SWkwRFVkZnFkaDhrSHAxV1ZjNFYxeVVWRVhzNjY2azc5UQ?oc=5",
+              "lang": "ZH"
+            },
+            {
+              "name": "VLR.gg",
+              "url": "https://www.vlr.gg/804626/weibo-gaming-announces-babybay-and-razziss",
+              "lang": "EN"
+            }
+          ]
+        },
         {
-          "name": "量子位",
-          "url": "https://www.qbitai.com/2026/12/518834.html",
-          "lang": "ZH"
-        }
-      ]
-    },
-    {
-      "category": "开源与工具",
-      "title": "研究团队公布无需数据手套的灵巧操作数据方案",
-      "summary": "东阳光未来实验室推出面向灵巧操作的标准化数据方案，使用8台相机进行裸手捕捉，生成千万帧、400Hz的操作数据。该方法试图降低对数据手套的依赖，为机器人学习提供更大规模、更接近自然操作方式的训练素材。",
-      "highlights": [
-        "使用8台相机进行裸手捕捉",
-        "数据规模达千万帧，采样频率为400Hz"
-      ],
-      "sources": [
+          "category": "转会与阵容",
+          "title": "KRÜ Esports完成VCT Americas 2027全新五人阵容",
+          "summary": "KRÜ Esports完成VCT Americas 2027阵容组建，签下Darker、Shyy、benG、raised和david，形成全新的五人阵容。相关报道显示，队伍已围绕新成员完成整体重组。",
+          "highlights": [
+            "Darker、Shyy、benG、raised和david加入KRÜ",
+            "KRÜ完成VCT Americas 2027阵容组建"
+          ],
+          "sources": [
+            {
+              "name": "Sheep Esports",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMG1qanZ2OXdzQjh2NVlXZjRtZ2l1X1UtcHR1LV9EZWQ0T09CdENhMU5EOTRpTklqVDI2REVWRFQ4UVlwZjlpWVZjaHFMYkFtRGlvUV9HQmFobE1rV1hNLWpCazdBQlROSkRud3UzN3BlZ3VvTXhOZ1duZW9nZ2lRdm1kRUluMTJfWDlXWHlycmtGM19qRXZkTS1URQ?oc=5",
+              "lang": "EN"
+            },
+            {
+              "name": "VLR.gg",
+              "url": "https://www.vlr.gg/804294/kr-signs-darker-shyy-beng-raised-and-david-to-assemble-all-new-five",
+              "lang": "EN"
+            }
+          ]
+        },
         {
-          "name": "量子位",
-          "url": "https://www.qbitai.com/2026/12/518786.html",
-          "lang": "ZH"
-        }
-      ]
-    },
-    {
-      "category": "深度观察",
-      "title": "Anthropic用Claude生成逾250个生物学研究假设",
-      "summary": "Anthropic公布了由Claude生成的250多个科学猜想，内容涉及鲨鱼基因、自身免疫疾病等生物学问题。这些猜想属于尚未证实的假设，案例展示了生成式AI从整理既有数据转向提出可供科学家验证的新问题，同时也凸显后续验证的重要性。",
-      "highlights": [
-        "生成超过250个科学猜想",
-        "涉及鲨鱼基因和自身免疫疾病等方向"
-      ],
-      "sources": [
-        {
-          "name": "MIT Tech Review",
-          "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-          "lang": "EN"
+          "category": "战队与选手",
+          "title": "GAM教练组补充Platoon与Aimix Strange",
+          "summary": "GAM为教练组补充Platoon与Aimix Strange，队伍幕后配置出现人员调整。候选信息确认两人进入教练席，但未披露具体职责、合同情况或后续执教安排。",
+          "highlights": [
+            "Platoon加入GAM教练组",
+            "Aimix Strange加入GAM教练组"
+          ],
+          "sources": [
+            {
+              "name": "VLR.gg",
+              "url": "https://www.vlr.gg/804687/gam-loads-up-coaching-booth-with-platoon-and-aimix-strange",
+              "lang": "EN"
+            }
+          ]
         }
       ]
     }
