@@ -1,45 +1,134 @@
-feeds:
-  - name: OpenAI News
-    url: https://openai.com/news/rss.xml
-    lang: EN
-    limit: 5
-  - name: Google DeepMind
-    url: https://deepmind.google/blog/rss.xml
-    lang: EN
-    limit: 5
-  - name: Hugging Face
-    url: https://huggingface.co/blog/feed.xml
-    lang: EN
-    limit: 5
-  - name: Simon Willison
-    url: https://simonwillison.net/atom/everything/
-    lang: EN
-    limit: 5
-  - name: Hacker News
-    url: https://hnrss.org/frontpage
-    lang: EN
-    limit: 8
-  - name: TechCrunch AI
-    url: https://techcrunch.com/category/artificial-intelligence/feed/
-    lang: EN
-    limit: 6
-  - name: The Verge AI
-    url: https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
-    lang: EN
-    limit: 6
-  - name: MIT Tech Review
-    url: https://www.technologyreview.com/topic/artificial-intelligence/feed
-    lang: EN
-    limit: 5
-  - name: 量子位
-    url: https://www.qbitai.com/feed
-    lang: ZH
-    limit: 6
-  - name: 机器之心
-    url: https://www.jiqizhixin.com/rss
-    lang: ZH
-    limit: 6
-  - name: 少数派
-    url: https://sspai.com/feed
-    lang: ZH
-    limit: 4
+channels:
+  - id: ai
+    name: AI 与科技前沿
+    icon: "🤖"
+    lookback_hours: 36
+    min_items: 6
+    max_items: 10
+    categories:
+      - 模型发布
+      - 开源与工具
+      - 行业与商业
+      - 深度观察
+    editor_note: "你是专业克制的 AI 与科技前沿早报主编。聚焦模型发布、核心开源工具、大厂战略与高质量行业观察，剔除公关软文和标题党。"
+    feeds:
+      - name: OpenAI News
+        url: https://openai.com/news/rss.xml
+        lang: EN
+        limit: 5
+      - name: Google DeepMind
+        url: https://deepmind.google/blog/rss.xml
+        lang: EN
+        limit: 5
+      - name: Hugging Face
+        url: https://huggingface.co/blog/feed.xml
+        lang: EN
+        limit: 5
+      - name: Simon Willison
+        url: https://simonwillison.net/atom/everything/
+        lang: EN
+        limit: 5
+      - name: TechCrunch AI
+        url: https://techcrunch.com/category/artificial-intelligence/feed/
+        lang: EN
+        limit: 6
+      - name: The Verge AI
+        url: https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
+        lang: EN
+        limit: 6
+      - name: MIT Tech Review
+        url: https://www.technologyreview.com/topic/artificial-intelligence/feed
+        lang: EN
+        limit: 5
+      - name: 量子位
+        url: https://www.qbitai.com/feed
+        lang: ZH
+        limit: 6
+      - name: 机器之心
+        url: https://www.jiqizhixin.com/rss
+        lang: ZH
+        limit: 6
+      - name: 少数派
+        url: https://sspai.com/feed
+        lang: ZH
+        limit: 4
+
+  - id: dev
+    name: 开源与开发者生态
+    icon: "🛠️"
+    lookback_hours: 48
+    min_items: 6
+    max_items: 9
+    categories:
+      - 开源项目
+      - 工程实践
+      - 工具与平台
+      - 社区热议
+    editor_note: "你是资深软件工程与开源生态主编。聚焦热门开源项目发布、开发者工具更新、架构/工程深度实战与高赞社区讨论，跳过基础入门水文和纯推广软文。"
+    feeds:
+      - name: The GitHub Blog
+        url: https://github.blog/feed/
+        lang: EN
+        limit: 5
+      - name: GitHub Changelog
+        url: https://github.blog/changelog/feed/
+        lang: EN
+        limit: 6
+      - name: Hacker News
+        url: https://hnrss.org/frontpage
+        lang: EN
+        limit: 10
+      - name: Lobsters
+        url: https://lobste.rs/rss
+        lang: EN
+        limit: 10
+      - name: DEV Community
+        url: https://dev.to/feed
+        lang: EN
+        limit: 6
+      - name: web.dev
+        url: https://web.dev/feed.xml
+        lang: EN
+        limit: 4
+      - name: HelloGitHub
+        url: https://hellogithub.com/rss
+        lang: ZH
+        limit: 4
+      - name: 阮一峰的网络日志
+        url: https://feeds.feedburner.com/ruanyifeng
+        lang: ZH
+        limit: 3
+
+  - id: valorant
+    name: 无畏契约职业赛事
+    icon: "🎯"
+    lookback_hours: 72
+    min_items: 5
+    max_items: 8
+    categories:
+      - 赛事战报
+      - 转会与阵容
+      - 赛制与官方
+      - 战队与选手
+    editor_note: "你是资深无畏契约（VALORANT）职业电竞主编。只关注职业赛事相关动态：VCT 全球四大联赛（CN、太平洋、美洲、EMEA）、启点赛/大师赛/全球冠军赛战报、战队转会官宣与流言、教练及阵容变动、官方赛制与赛事公告。必须过滤掉普通游戏皮肤售卖、新手教学、准星推荐或与职业赛无关的八卦；选手 ID、战队简称（如 EDG、BLG、PRX、G2、FNC、TH、SEN 等）和赛事简称（VCT）保留原名不要强行意译。"
+    feeds:
+      - name: VLR.gg
+        url: https://www.vlr.gg/rss
+        lang: EN
+        limit: 12
+      - name: Dot Esports
+        url: https://dotesports.com/valorant/feed
+        lang: EN
+        limit: 8
+      - name: Fragster
+        url: https://fragster.com/valorant/feed
+        lang: EN
+        limit: 6
+      - name: Google News VCT (EN)
+        url: https://news.google.com/rss/search?q=VCT+OR+%22Valorant+esports%22+when:7d&hl=en-US&gl=US&ceid=US:en
+        lang: EN
+        limit: 10
+      - name: Google News 无畏契约赛事 (ZH)
+        url: https://news.google.com/rss/search?q=%E6%97%A0%E7%95%8F%E5%A5%91%E7%BA%A6+(VCT+OR+%E8%B5%9B%E4%BA%8B+OR+%E6%88%98%E9%98%9F+OR+%E8%BD%AC%E4%BC%9A)+when:7d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans
+        lang: ZH
+        limit: 10
