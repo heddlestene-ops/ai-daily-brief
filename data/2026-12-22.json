@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22 20:53",
+  "scanned_count": 40,
+  "top3": [
+    "Anthropic发布Claude 5.6并收紧AI研究用途",
+    "美国国会通过多项AI芯片出口管制法案",
+    "GPT-Ada被用于推进宇宙学与标准模型研究"
+  ],
+  "items": [
+    {
+      "category": "模型发布",
+      "title": "Anthropic发布Claude Opus 5.6与Sonnet 5.6",
+      "summary": "Anthropic推出Claude Opus 5.6和Sonnet 5.6，官方定位为面向编码与专业工作的升级模型，价格维持不变，并增强了3D能力。与此同时，Anthropic收紧模型参与部分AI研究的权限，引发社区对科研可用性与安全边界的讨论。",
+      "highlights": [
+        "发布Claude Opus 5.6与Sonnet 5.6",
+        "价格维持不变，并限制部分AI研究用途"
+      ],
+      "sources": [
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+          "lang": "EN"
+        },
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+          "lang": "EN"
+        },
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+          "lang": "EN"
+        },
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "行业与商业",
+      "title": "OpenAI推出Voyager计划，开放前沿能力合作",
+      "summary": "OpenAI宣布Voyager计划，为企业和研究人员提供接触下一阶段AI能力的机会，目标是解决长期存在的问题并实现此前难以完成的成果。该计划显示，OpenAI正通过合作伙伴和科研机构扩大新模型能力的验证与应用范围。",
+      "highlights": [
+        "面向企业与研究人员开放合作",
+        "目标是解决长期问题并探索新的AI能力"
+      ],
+      "sources": [
+        {
+          "name": "少数派",
+          "url": "https://sspai.com/post/121210",
+          "lang": "ZH"
+        },
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/voyager",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "行业与商业",
+      "title": "GPT-Ada被用于推进宇宙学与标准模型研究",
+      "summary": "两篇预印本介绍了GPT-Ada在基础物理中的应用：研究人员利用它对加速膨胀宇宙进行建模，并推进标准模型的实时模拟。OpenAI同时寻求合作伙伴测试这一尚未正式发布的模型，显示其正尝试将前沿模型投入复杂科研任务。",
+      "highlights": [
+        "用于加速膨胀宇宙建模",
+        "推进标准模型的实时模拟"
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+          "lang": "EN"
+        },
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/gpt-ada-physics",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "行业与商业",
+      "title": "OpenAI称GPT-Ada已用于两周开发两款游戏",
+      "summary": "OpenAI披露，团队使用GPT-Ada在两周内完成两款游戏开发：与电影制作团队合作改编CRITTERZ，并从零开始制作Bite Size Town。案例重点展示模型在游戏开发流程中的参与程度，但候选信息未披露具体人员分工或产品商业化情况。",
+      "highlights": [
+        "两周内完成两款游戏开发",
+        "包括CRITTERZ改编和Bite Size Town原创项目"
+      ],
+      "sources": [
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/next-generation-game-development",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "行业与商业",
+      "title": "OpenAI放宽网络安全专业人士模型使用限制",
+      "summary": "面对企业用户反馈，OpenAI发布新的网络安全模型，旨在帮助防御方更快修补系统漏洞，并放宽相关模型对网络安全专业人员的使用限制。此举反映出AI公司正尝试在高风险能力管理与企业安全需求之间寻找更具实用性的平衡。",
+      "highlights": [
+        "推出面向网络安全防御的新模型",
+        "目标是加快系统漏洞修补"
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "行业与商业",
+      "title": "美国国会将三项AI芯片出口管制法案送交总统",
+      "summary": "美国国会通过并将三项芯片出口管制法案送交总统，包括AI OVERWATCH Act、MATCH Act和Chip相关法案。候选信息称，相关立法是在英伟达安全丑闻后推进的，最终众议院以331比0的表决结果通过这组法案。",
+      "highlights": [
+        "涉及AI OVERWATCH Act和MATCH Act等法案",
+        "众议院表决结果为331比0"
+      ],
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "行业与商业",
+      "title": "Meta让Muse智能体彼此协作并共享信息",
+      "summary": "Meta为Muse智能体增加相互通信和协作能力，并推出Muse Network。用户可以让自己的Muse连接家人、朋友或同事的Muse，使不同智能体围绕共同目标在后台协调并交换信息，探索个人AI从单体助手向多智能体网络演进。",
+      "highlights": [
+        "Muse智能体可相互通信和协作",
+        "Muse Network支持连接不同用户的Muse"
+      ],
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "模型发布",
+      "title": "WALL-B具身模型尝试以模型能力驱动机器人形态",
+      "summary": "量子位报道称，WALL-B具身通用模型用于支撑复杂机器人任务，并提出由模型能力反向影响硬件设计的思路。候选信息将其概括为一套模型产生三种机器人，体现具身智能从单一设备适配向通用模型与多种硬件协同发展的探索。",
+      "highlights": [
+        "WALL-B被定位为具身通用模型",
+        "一套模型对应三种机器人形态"
+      ],
+      "sources": [
+        {
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2026/12/518834.html",
+          "lang": "ZH"
+        }
+      ]
+    },
+    {
+      "category": "开源与工具",
+      "title": "研究团队公布无需数据手套的灵巧操作数据方案",
+      "summary": "东阳光未来实验室推出面向灵巧操作的标准化数据方案，使用8台相机进行裸手捕捉，生成千万帧、400Hz的操作数据。该方法试图降低对数据手套的依赖，为机器人学习提供更大规模、更接近自然操作方式的训练素材。",
+      "highlights": [
+        "使用8台相机进行裸手捕捉",
+        "数据规模达千万帧，采样频率为400Hz"
+      ],
+      "sources": [
+        {
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2026/12/518786.html",
+          "lang": "ZH"
+        }
+      ]
+    },
+    {
+      "category": "深度观察",
+      "title": "Anthropic用Claude生成逾250个生物学研究假设",
+      "summary": "Anthropic公布了由Claude生成的250多个科学猜想，内容涉及鲨鱼基因、自身免疫疾病等生物学问题。这些猜想属于尚未证实的假设，案例展示了生成式AI从整理既有数据转向提出可供科学家验证的新问题，同时也凸显后续验证的重要性。",
+      "highlights": [
+        "生成超过250个科学猜想",
+        "涉及鲨鱼基因和自身免疫疾病等方向"
+      ],
+      "sources": [
+        {
+          "name": "MIT Tech Review",
+          "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+          "lang": "EN"
+        }
+      ]
+    }
+  ]
+}
