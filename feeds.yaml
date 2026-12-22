@@ -1,0 +1,45 @@
+feeds:
+  - name: OpenAI News
+    url: https://openai.com/news/rss.xml
+    lang: EN
+    limit: 5
+  - name: Google DeepMind
+    url: https://deepmind.google/blog/rss.xml
+    lang: EN
+    limit: 5
+  - name: Hugging Face
+    url: https://huggingface.co/blog/feed.xml
+    lang: EN
+    limit: 5
+  - name: Simon Willison
+    url: https://simonwillison.net/atom/everything/
+    lang: EN
+    limit: 5
+  - name: Hacker News
+    url: https://hnrss.org/frontpage
+    lang: EN
+    limit: 8
+  - name: TechCrunch AI
+    url: https://techcrunch.com/category/artificial-intelligence/feed/
+    lang: EN
+    limit: 6
+  - name: The Verge AI
+    url: https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
+    lang: EN
+    limit: 6
+  - name: MIT Tech Review
+    url: https://www.technologyreview.com/topic/artificial-intelligence/feed
+    lang: EN
+    limit: 5
+  - name: 量子位
+    url: https://www.qbitai.com/feed
+    lang: ZH
+    limit: 6
+  - name: 机器之心
+    url: https://www.jiqizhixin.com/rss
+    lang: ZH
+    limit: 6
+  - name: 少数派
+    url: https://sspai.com/feed
+    lang: ZH
+    limit: 4
