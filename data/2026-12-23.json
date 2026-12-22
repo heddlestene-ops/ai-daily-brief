@@ -1,0 +1,448 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23 07:31",
+  "channels": [
+    {
+      "id": "ai",
+      "name": "AI 与科技前沿",
+      "icon": "🤖",
+      "scanned_count": 34,
+      "top3": [
+        "Anthropic发布Claude Opus与Sonnet 5.6",
+        "Meta让个人Muse代理彼此协作",
+        "OpenAI为金融服务推出GPT-6.3 Astra"
+      ],
+      "items": [
+        {
+          "category": "模型发布",
+          "title": "Anthropic发布Claude 5.6系列模型",
+          "summary": "Anthropic发布Claude Opus 5.6和Claude Sonnet 5.6，官方称其面向日常编码与专业工作。相关报道还关注模型对部分AI研究请求的限制，以及订阅用户使用额度调整。",
+          "highlights": [
+            "发布Opus 5.6与Sonnet 5.6",
+            "模型对部分AI研究请求设置限制"
+          ],
+          "sources": [
+            {
+              "name": "Simon Willison",
+              "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+              "lang": "EN"
+            },
+            {
+              "name": "Simon Willison",
+              "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+              "lang": "EN"
+            },
+            {
+              "name": "The Verge AI",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "模型发布",
+          "title": "OpenAI推出金融服务版ChatGPT",
+          "summary": "OpenAI推出面向金融服务的新版ChatGPT，使用GPT-6.3 Astra，重点增强金融推理、金融搜索、公司筛选工具和金融数据覆盖，瞄准金融机构和相关专业工作场景。",
+          "highlights": [
+            "搭载GPT-6.3 Astra",
+            "提供金融搜索与公司筛选工具"
+          ],
+          "sources": [
+            {
+              "name": "OpenAI News",
+              "url": "https://openai.com/index/chatgpt-financial-services-updates",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "开源与工具",
+          "title": "Devin编码代理登陆iPhone和iPad",
+          "summary": "Cognition将AI编码代理Devin带到iPhone和iPad，开发者可以在移动设备上委派编码任务、审阅拉取请求并合并代码，减少对桌面电脑的依赖。",
+          "highlights": [
+            "支持iPhone和iPad",
+            "可委派编码任务并合并代码"
+          ],
+          "sources": [
+            {
+              "name": "TechCrunch AI",
+              "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "开源与工具",
+          "title": "Google DeepMind评估智能体安全监督",
+          "summary": "Google DeepMind发布对内置安全监督智能体的早期评估，探索为AI智能体提供实时安全 oversight 的方法，重点涉及智能体运行过程中的监控与安全保障。",
+          "highlights": [
+            "评估内置安全监督智能体",
+            "关注AI智能体实时安全监督"
+          ],
+          "sources": [
+            {
+              "name": "Google DeepMind",
+              "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "行业与商业",
+          "title": "OpenAI更新安全案例方法",
+          "summary": "OpenAI介绍其安全案例方法，用于决定何时启动或暂停训练任务。评估范围包括对齐、遏制和监控，为高能力模型训练过程中的安全决策提供框架。",
+          "highlights": [
+            "安全案例用于启动或暂停训练",
+            "评估对齐、遏制与监控"
+          ],
+          "sources": [
+            {
+              "name": "OpenAI News",
+              "url": "https://openai.com/index/openai-safety-cases-update",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "行业与商业",
+          "title": "Meta推出Muse代理网络",
+          "summary": "Meta让个人Muse代理能够与家人、朋友和同事的Muse连接，在后台围绕共同目标沟通、协作和交换信息，展示其对社交网络中代理间协同的设想。",
+          "highlights": [
+            "Muse代理可彼此沟通协作",
+            "代理可在后台交换信息"
+          ],
+          "sources": [
+            {
+              "name": "TechCrunch AI",
+              "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+              "lang": "EN"
+            },
+            {
+              "name": "The Verge AI",
+              "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "行业与商业",
+          "title": "Google承认AI搜索减少网站访问",
+          "summary": "Google承认其AI搜索功能正在减少用户访问被引用网站的数量。相关说法出现在一篇随后被删除的Google Cloud博客文章中，引发搜索摘要与出版商流量关系的讨论。",
+          "highlights": [
+            "AI搜索导致更少用户点击来源网站",
+            "相关Google Cloud博客文章已删除"
+          ],
+          "sources": [
+            {
+              "name": "The Verge AI",
+              "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "行业与商业",
+          "title": "美国国会推进芯片出口管制法案",
+          "summary": "在英伟达相关安全丑闻后，美国国会向总统办公桌提交三项芯片出口管制法案。众议院以331比0通过相关方案，AI芯片监管与国家安全联系进一步强化。",
+          "highlights": [
+            "涉及三项芯片出口管制法案",
+            "众议院表决结果为331比0"
+          ],
+          "sources": [
+            {
+              "name": "The Verge AI",
+              "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "深度观察",
+          "title": "Anthropic用Claude生成科学猜想",
+          "summary": "Anthropic发布超过250条科学猜想，内容覆盖鲨鱼基因、自身免疫疾病等方向。这些未证实假设由Claude分析可用基因组数据并提出，显示AI在科学研究中的潜在影响。",
+          "highlights": [
+            "发布超过250条科学猜想",
+            "猜想基于基因组数据生成"
+          ],
+          "sources": [
+            {
+              "name": "MIT Tech Review",
+              "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+              "lang": "EN"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dev",
+      "name": "开源与开发者生态",
+      "icon": "🛠️",
+      "scanned_count": 35,
+      "top3": [
+        "Git 2.98 加快向大型仓库推送",
+        "Forgejo 源代码仓库据报遭入侵",
+        "Claude 5.6 两款模型在 Copilot 正式可用"
+      ],
+      "items": [
+        {
+          "category": "开源项目",
+          "title": "Git 2.98 优化大型仓库推送与共享对象性能",
+          "summary": "Git 2.98 的更新亮点集中在两类仓库操作：一是加快向大型仓库推送，二是改善通过 alternates 机制共享对象的仓库性能。与此同时，Git 项目也在为 Git 3.0 做准备。",
+          "highlights": [
+            "向大型仓库推送的速度得到改善",
+            "通过 alternates 共享对象的仓库获得性能优化"
+          ],
+          "sources": [
+            {
+              "name": "The GitHub Blog",
+              "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "开源项目",
+          "title": "Forgejo 源代码仓库据报遭入侵",
+          "summary": "Hacker News 上一则指向 Codeberg 帖子的消息称，Forgejo 源代码仓库遭入侵，报道将事件与一名贡献者联系起来。候选消息未说明受影响的版本、已发布软件包是否受到波及，或项目已采取哪些处置措施。",
+          "highlights": [
+            "消息指向 Codeberg 发布的社交平台帖子",
+            "现有摘要仅指向源代码仓库，未说明发布产物是否受影响"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News",
+              "url": "https://social.anoxinon.de/@Codeberg/117831508891479730",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "工具与平台",
+          "title": "Claude Opus 5.6 和 Sonnet 5.6 在 GitHub Copilot 正式可用",
+          "summary": "GitHub 宣布，Anthropic 的 Claude Opus 5.6 和 Claude Sonnet 5.6 均已在 GitHub Copilot 正式可用。此次更新同时纳入 Opus 和 Sonnet 两个系列的新版本，公告摘要未列出具体套餐或用量限制。",
+          "highlights": [
+            "正式可用的模型包括 Claude Opus 5.6",
+            "Claude Sonnet 5.6 同步正式可用"
+          ],
+          "sources": [
+            {
+              "name": "GitHub Changelog",
+              "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "工具与平台",
+          "title": "GitHub 企业公开监控新增通用敏感信息告警",
+          "summary": "GitHub 在企业账户的公开监控视图中新增通用模式告警。企业现在可以在该视图中看到不绑定特定服务提供商的敏感信息告警，例如私钥和数据库连接字符串，监控范围不再局限于服务商专属凭据。",
+          "highlights": [
+            "新增告警可在企业的公开监控视图中查看",
+            "通用模式示例包括私钥和数据库连接字符串"
+          ],
+          "sources": [
+            {
+              "name": "GitHub Changelog",
+              "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "工程实践",
+          "title": "发布评估实验：模型看见 31 项测试失败后仍判通过",
+          "summary": "一项发布评估实验记录了模型两次误判通过：第一次把迪拜的测试结果当成法兰克福的结果，第二次看到法兰克福有 31 项测试失败，仍判定通过。独立规则最终拦下发布，而调换提示词中的肯定与否定选项后，模型改判不通过。",
+          "highlights": [
+            "两次误判分别涉及结果归属错误和忽视失败信号",
+            "独立规则拦下发布，不依赖模型的通过判定"
+          ],
+          "sources": [
+            {
+              "name": "DEV Community",
+              "url": "https://dev.to/ihtisham_official/31-tests-failed-my-ai-said-pass-then-i-swapped-a-and-b-fbi",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "工程实践",
+          "title": "从单个 API 到 Outbox 与 Inbox 的九步演进",
+          "summary": "文章用九个步骤描述单个 API 端点如何演进为采用 Outbox 和 Inbox 的分布式系统。作者主张先明确每一步需要解决的问题，再决定是否引入消息代理、微服务或事件，而不是一开始就照着分布式架构的终态搭建。",
+          "highlights": [
+            "以单个 API 端点为起点，按九步推进架构演进",
+            "重点是解释每个架构组件为何引入，而非罗列组件"
+          ],
+          "sources": [
+            {
+              "name": "DEV Community",
+              "url": "https://dev.to/seanxlchen/how-one-service-gets-pushed-into-a-distributed-system-nine-steps-from-an-api-endpoint-to-outbox--aae",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "工具与平台",
+          "title": "GitHub 问题时间线预览将默认开启",
+          "summary": "GitHub 将在接下来一周内分批为 github.com 所有套餐的用户默认开启新版问题时间线公开预览。新版会加载更多评论和关键更新，同一公告也提到了草稿问题状态，但候选摘要未说明该状态的具体用法。",
+          "highlights": [
+            "默认开启变更覆盖 github.com 的所有套餐",
+            "新版时间线会加载更多评论和关键更新"
+          ],
+          "sources": [
+            {
+              "name": "GitHub Changelog",
+              "url": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/",
+              "lang": "EN"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "valorant",
+      "name": "无畏契约职业赛事",
+      "icon": "🎯",
+      "scanned_count": 26,
+      "top3": [
+        "EDG启用新阵容，三名新成员加入",
+        "WBG官宣BABYBAY与Razziss加盟",
+        "KRÜ完成VCT Americas 2027全新五人组"
+      ],
+      "items": [
+        {
+          "category": "转会与阵容",
+          "title": "Sato加入G2，瞄准全球冠军赛",
+          "summary": "Sato回顾自己2025年在VCT新秀赛季的经历，并称2026年随LEV在伦敦夺冠。2027赛季开启前，他加入G2，目标是随这支新阵容冲击全球冠军赛；G2同样渴望赢得国际赛事冠军。",
+          "highlights": [
+            "Sato曾随LEV在2026年伦敦夺冠",
+            "他将在2027赛季前加入G2"
+          ],
+          "sources": [
+            {
+              "name": "17173",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOWkotaUNoUXZ5NG9JTThBNGJ3NXM4Q0lzT09zTnF6NEpSWjRIX0lWTU5nbEE1RjVaLU8zNDhkRnpWblZKSXFmanc5c04wai1lSmlnZ0haVjNBRzRTbGFIZ0U1SGJhQQ?oc=5",
+              "lang": "ZH"
+            },
+            {
+              "name": "VLR.gg",
+              "url": "https://www.vlr.gg/804691/that-should-have-been-me-sato-has-champs-ambitions-with-scary-g2-team",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "转会与阵容",
+          "title": "EDG引入Rossy、iamgrq与yosemite",
+          "summary": "EDward Gaming宣布阵容进入新阶段，Rossy、iamgrq与yosemite加入，队伍同时有三名成员离队。此举意味着EDG将告别此前赢得冠军的核心阵容，围绕新班底展开后续赛季准备。",
+          "highlights": [
+            "Rossy、iamgrq与yosemite加入EDG",
+            "队伍同时有三名成员离队"
+          ],
+          "sources": [
+            {
+              "name": "VLR.gg",
+              "url": "https://www.vlr.gg/804672/edward-gaming-ushers-in-new-era-with-rossy-iamgrq-yosemite",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "转会与阵容",
+          "title": "WBG官宣BABYBAY与Razziss加盟",
+          "summary": "WBG宣布引入BABYBAY和Razziss，两名外援将在2027赛季前加入队伍。BABYBAY此前效力G2，相关报道将这次补强与WBG备战VCT CN 2027及冲击新赛季目标联系起来。",
+          "highlights": [
+            "BABYBAY此前效力G2",
+            "两人将为WBG出战2027赛季"
+          ],
+          "sources": [
+            {
+              "name": "5EPlay",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ra1cxTlMxWm5PbHNFSURVNmpGYlJVN2U2WGcyQ0tiNkRqUDVnQXltSGNjNlZGeDdGckJCcFpLMmZUOEt5SWkwRFVkZnFkaDhrSHAxV1ZjNFYxeVVWRVhzNjY2azc5UQ?oc=5",
+              "lang": "ZH"
+            },
+            {
+              "name": "VLR.gg",
+              "url": "https://www.vlr.gg/804626/weibo-gaming-announces-babybay-and-razziss",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "转会与阵容",
+          "title": "KRÜ完成VCT Americas 2027全新五人阵容",
+          "summary": "KRÜ Esports为VCT Americas 2027完成全新五人阵容，Darker、Shyy、benG、raised和david入队。报道强调这是一套重新组建的首发五人组，标志着KRÜ将以全新班底进入下一赛季。",
+          "highlights": [
+            "Darker、Shyy、benG、raised和david入队",
+            "KRÜ已完成VCT Americas 2027阵容"
+          ],
+          "sources": [
+            {
+              "name": "Sheep Esports",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMG1qanZ2OXdzQjh2NVlXZjRtZ2l1X1UtcHR1LV9EZWQ0T09CdENhMU5EOTRpTklqVDI2REVWRFQ4UVlwZjlpWVZjaHFMYkFtRGlvUV9HQmFobE1rV1hNLWpCazdBQlROSkRud3UzN3BlZ3VvTXhOZ1duZW9nZ2lRdm1kRUluMTJfWDlXWHlycmtGM19qRXZkTS1URQ?oc=5",
+              "lang": "EN"
+            },
+            {
+              "name": "VLR.gg",
+              "url": "https://www.vlr.gg/804294/kr-signs-darker-shyy-beng-raised-and-david-to-assemble-all-new-five",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "战队与选手",
+          "title": "GAM扩充教练团队，Platoon与Aimix Strange加入",
+          "summary": "GAM调整教练席配置，Platoon与Aimix Strange加入教练团队。相关报道将此次动作概括为GAM扩充教练席，显示队伍正在为后续职业赛事完善幕后配置与备战体系。",
+          "highlights": [
+            "Platoon加入GAM教练团队",
+            "Aimix Strange加入GAM教练团队"
+          ],
+          "sources": [
+            {
+              "name": "VLR.gg",
+              "url": "https://www.vlr.gg/804687/gam-loads-up-coaching-booth-with-platoon-and-aimix-strange",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "转会与阵容",
+          "title": "KillerS与Suka被曝将加盟GAM",
+          "summary": "消息人士称，KillerS和Suka均有望加盟GAM Esports，参加2027 VCT赛季。两则报道分别指向GAM在新赛季前继续补充阵容，相关动向将影响队伍的后续阵容规划。",
+          "highlights": [
+            "KillerS被曝将加入GAM Esports",
+            "Suka被曝将参加GAM的2027 VCT赛季"
+          ],
+          "sources": [
+            {
+              "name": "Sheep Esports",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaFA0OFVsdGlVQmxQTEM0U3VlNFUzSk00djNxN3Z5RktueUpocjdULVNnal9VY1VmUXVFRERLX1R4VkhOaXBoenNqbFFlcEhrMndyVk5EeC0zSHRKd3FqeGVCdlEzWFFzX2lDSTAwSE1fbWxVNldrUFN2Y0NvMTJxbmZxaU9jMmpsTURoZkV5MXdDY2VxY0Q0NU04bEU?oc=5",
+              "lang": "EN"
+            },
+            {
+              "name": "Sheep Esports",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ2ZSVEZ6b19iQzdxd0ExRGJ5dEZBU3M0RUNPSXVDaE9HWnlxdlViQWtYaHN1dVJGeXE5WG04Vjg5Y0Rva2hWRDJFNVh1cnhCTWtKUDk2cm5IRWUxN2RLYjV4R0JyVDZtS29IWXFvUmw2eUdYM1JtTEprM1F1RzNSWTdsM0tRSmJqUlkwdnAtQzlvbDVHTTRGRDhDblNjZ2M3SHc?oc=5",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "战队与选手",
+          "title": "iZu领跑2026 VCT韩国选手rating榜",
+          "summary": "2026 VCT韩国选手rating榜显示，iZu以1.12领跑，t3排名第五。该榜单从rating维度呈现韩国选手的排名情况，iZu与t3的名次差异构成榜单中的主要看点。",
+          "highlights": [
+            "iZu以1.12排名第一",
+            "t3在榜单中排名第五"
+          ],
+          "sources": [
+            {
+              "name": "虎扑",
+              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xYjlhX0x2Z0FKdE1YLS1TVHdCekpTLXl3cUNyTDVqazdjR2l6MDNSZ0lCNHhoZVdyUnVZR2d2MnBuRDBfMVptRTFRMA?oc=5",
+              "lang": "ZH"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
