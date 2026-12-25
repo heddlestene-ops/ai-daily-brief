@@ -1,0 +1,439 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26 07:30",
+  "channels": [
+    {
+      "id": "ai",
+      "name": "AI 与科技前沿",
+      "icon": "🤖",
+      "scanned_count": 21,
+      "top3": [
+        "范式智能开源4B端侧机器人规划模型 Phai-E1",
+        "腾讯云与MiniMax完成20余项沙箱优化",
+        "Meta文件披露员工曾讨论AI对出版商的影响"
+      ],
+      "items": [
+        {
+          "category": "模型发布",
+          "title": "范式智能开源4B端侧机器人规划模型 Phai-E1",
+          "summary": "范式智能发布并开源端侧机器人规划模型 Phai-E1，并将其接入 PhanthyMotus。团队称，该4B模型在无网络环境下的机器人规划能力可逼近 GPT-6.3 Astra 级别。",
+          "highlights": [
+            "模型为4B端侧机器人规划模型",
+            "官方称无网环境下可逼近 GPT-6.3 Astra 级机器人规划能力"
+          ],
+          "sources": [
+            {
+              "name": "量子位",
+              "url": "https://www.qbitai.com/2026/12/519396.html",
+              "lang": "ZH"
+            }
+          ]
+        },
+        {
+          "category": "开源与工具",
+          "title": "腾讯云与MiniMax完成20余项大模型强化学习沙箱优化",
+          "summary": "腾讯云联合 MiniMax 完成20余项沙箱优化，目标是提升大模型强化学习效率。候选信息未披露具体优化项目及测试结果，但该合作聚焦强化学习训练基础设施。",
+          "highlights": [
+            "腾讯云与MiniMax展开联合优化",
+            "累计完成20余项沙箱优化"
+          ],
+          "sources": [
+            {
+              "name": "量子位",
+              "url": "https://www.qbitai.com/2026/12/519501.html",
+              "lang": "ZH"
+            }
+          ]
+        },
+        {
+          "category": "开源与工具",
+          "title": "腾讯云发布面向Agent的AI网关新版本",
+          "summary": "腾讯云发布 AI 网关新版本，将模型网关、MCP 网关与 Agent 网关合并，继续把云原生服务治理能力延伸到 Agent 场景。候选信息未披露具体版本号和功能清单。",
+          "highlights": [
+            "模型、MCP、Agent 三类网关合一",
+            "产品定位延伸至 Agent 服务治理"
+          ],
+          "sources": [
+            {
+              "name": "量子位",
+              "url": "https://www.qbitai.com/2026/12/519436.html",
+              "lang": "ZH"
+            }
+          ]
+        },
+        {
+          "category": "模型发布",
+          "title": "腾讯混元、智谱与OpenAI均有产品更新",
+          "summary": "少数派汇总称，腾讯混元发布 Hy4.1 flash 模型，智谱开源 GLM-5.4 AI 模型，OpenAI 则升级 ChatGPT 与 Codex 的声音生成能力。候选信息未提供各项更新的技术细节。",
+          "highlights": [
+            "腾讯混元发布 Hy4.1 flash 模型",
+            "智谱开源 GLM-5.4，OpenAI升级 ChatGPT 与 Codex 声音生成能力"
+          ],
+          "sources": [
+            {
+              "name": "少数派",
+              "url": "https://sspai.com/post/121513",
+              "lang": "ZH"
+            }
+          ]
+        },
+        {
+          "category": "行业与商业",
+          "title": "马斯克收购德国公司，指向制造设备制造",
+          "summary": "量子位报道称，马斯克近期收购了一家德国公司，并以“需要制造制造机器的机器”概括这一动作的方向。候选信息没有披露被收购公司的名称、交易金额或具体业务安排。",
+          "highlights": [
+            "马斯克收购了一家德国公司",
+            "相关表述指向制造设备制造能力"
+          ],
+          "sources": [
+            {
+              "name": "量子位",
+              "url": "https://www.qbitai.com/2026/12/519455.html",
+              "lang": "ZH"
+            }
+          ]
+        },
+        {
+          "category": "深度观察",
+          "title": "Meta诉讼文件披露员工曾讨论生成式AI对出版商的影响",
+          "summary": "Meta与 Entrepreneur 杂志的版权诉讼中，一份未删节文件引用了多名 Meta 员工的讨论，内容涉及 AI 模型训练对出版商网站流量和收益的潜在影响，并承认内容收益分配存在争议。",
+          "highlights": [
+            "未删节诉讼文件引用多名Meta员工",
+            "员工讨论AI可能减少出版商流量及内容收益分配问题"
+          ],
+          "sources": [
+            {
+              "name": "The Verge AI",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "行业与商业",
+          "title": "SpaceX被报道计划将数据中心部署到轨道",
+          "summary": "The Verge 报道称，SpaceX 计划把数据中心部署到轨道。文章将这一设想放在地面数据中心扩张与社区反感的背景下讨论，但候选信息没有给出项目规模、时间表或技术方案。",
+          "highlights": [
+            "SpaceX计划把数据中心部署到轨道",
+            "报道将其与地面数据中心的社区接受度问题联系起来"
+          ],
+          "sources": [
+            {
+              "name": "The Verge AI",
+              "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "深度观察",
+          "title": "AI安全担忧推动研究人员选择“降速退出”",
+          "summary": "TechCrunch称，部分 AI 研究人员因担心开发速度超过安全能力而选择“pace-quitting”，并推动更严格监管。报道认为，这股趋势可能影响围绕超级智能展开的竞争及其在2027年之后的发展方向。",
+          "highlights": [
+            "研究人员担忧AI开发速度超过安全能力",
+            "相关行动推动监管讨论，并可能影响超级智能竞争"
+          ],
+          "sources": [
+            {
+              "name": "TechCrunch AI",
+              "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+              "lang": "EN"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dev",
+      "name": "开源与开发者生态",
+      "icon": "🛠️",
+      "scanned_count": 28,
+      "top3": [
+        "GitHub Copilot for JetBrains新增定时自动化与MCP支持",
+        "Ruby编译器实践文章引发Hacker News热议",
+        "上游anacron被曝自2025年12月存在后门"
+      ],
+      "items": [
+        {
+          "category": "工具与平台",
+          "title": "GitHub Copilot for JetBrains加入定时自动化与MCP支持",
+          "summary": "GitHub Copilot for JetBrains本次更新加入Automations的cron触发器，扩展自动化调度选项，并提供新的远程会话启动方式。同时支持内联聊天交接和MCP elicitation，增强了开发者在IDE中编排任务与交互的能力。",
+          "highlights": [
+            "Automations支持cron触发器和更多调度选项",
+            "新增内联聊天交接、远程会话启动及MCP elicitation支持"
+          ],
+          "sources": [
+            {
+              "name": "GitHub Changelog",
+              "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "开源项目",
+          "title": "Futhark 1.0正式发布",
+          "summary": "Lobsters候选列表显示，函数式数组编程语言Futhark发布1.0版本。该条目未提供具体变更内容、兼容性说明或迁移信息，但正式版本发布本身是项目发展中的重要节点，值得关注其后续文档与生态进展。",
+          "highlights": [
+            "项目名称为Futhark",
+            "本次事件为1.0版本发布"
+          ],
+          "sources": [
+            {
+              "name": "Lobsters",
+              "url": "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "工程实践",
+          "title": "开发者分享从零构建Ruby编译器的实践",
+          "summary": "Hacker News收录了一篇题为《I Built a Ruby Compiler》的文章，当前条目标注为系列第二部分，并引发较多社区讨论。文章聚焦Ruby编译器构建实践，适合关注语言实现、编译器工程和运行时机制的开发者阅读。",
+          "highlights": [
+            "文章主题是构建Ruby编译器",
+            "当前内容为系列第二部分"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News",
+              "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "开源项目",
+          "title": "Hy4.1 Flash项目登上Hacker News",
+          "summary": "Hacker News收录了腾讯Hunyuan组织的Hy4.1 Flash项目，项目链接指向GitHub仓库。候选信息未披露其具体能力、架构或性能数据，但项目获得社区关注，适合进一步查看仓库中的实现说明与使用文档。",
+          "highlights": [
+            "项目名为Hy4.1 Flash",
+            "仓库归属于Tencent-Hunyuan组织"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News",
+              "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "工具与平台",
+          "title": "Jev 1.16发布并引发社区讨论",
+          "summary": "Hacker News收录了typesafe.ai发布的Jev 1.16相关公告，并形成社区讨论。候选信息只确认了项目名称、版本号和发布来源，没有提供具体功能变更或升级注意事项，后续评估应以原始发布说明为准。",
+          "highlights": [
+            "本次发布版本为Jev 1.16",
+            "发布来源为typesafe.ai"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News",
+              "url": "https://typesafe.ai/blog/jev-1-16",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "开源项目",
+          "title": "开源技能项目/visualize受到社区关注",
+          "summary": "Hacker News收录了名为“/visualize”的开源技能项目，项目描述为“visualize anything”，链接指向其公开站点。候选信息未说明实现方式、支持格式或部署要求，当前看点主要在于其将可视化能力封装为开源技能的项目定位。",
+          "highlights": [
+            "项目名称为/visualize",
+            "项目定位是用于可视化任何内容的开源技能"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News",
+              "url": "https://aaryan1524.github.io/Visualize/",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "开源项目",
+          "title": "Hyperbox跨平台邮件客户端项目亮相",
+          "summary": "Hacker News收录了daedlock/hyperbox项目，标题将其定位为高性能邮件客户端，并标注支持Linux、macOS和Windows。该条目未提供功能清单、技术栈或成熟度信息，当前可确认的价值在于其跨桌面平台的开源客户端方向。",
+          "highlights": [
+            "项目名为daedlock/hyperbox",
+            "标题标注支持Linux、macOS和Windows"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News",
+              "url": "https://github.com/daedlock/hyperbox",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "社区热议",
+          "title": "社区披露上游anacron自2025年12月存在后门",
+          "summary": "Lobsters出现关于“backdoor in upstream anacron since Dec 2025”的安全条目，指向上游anacron自2025年12月存在后门。候选信息未披露受影响版本、攻击方式、修复状态或核查建议，事件本身值得软件供应链维护者及时关注。",
+          "highlights": [
+            "事件涉及上游anacron",
+            "条目称后门自2025年12月存在"
+          ],
+          "sources": [
+            {
+              "name": "Lobsters",
+              "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+              "lang": "EN"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "valorant",
+      "name": "无畏契约职业赛事",
+      "icon": "🎯",
+      "scanned_count": 26,
+      "top3": [
+        "VCT China 2027 Kickoff揭晓首轮对阵",
+        "GAM Esports公布VCT Pacific 2027阵容",
+        "oonzmlp据传将加入KIWOOM DRX"
+      ],
+      "items": [
+        {
+          "category": "赛制与官方",
+          "title": "VCT China 2027 Kickoff首轮对阵揭晓",
+          "summary": "VCT China 2027 Kickoff抽签结果公布，12支参赛队伍的开幕阶段对阵已确定，赛事将在1月进行。对阵安排为新赛季中国赛区赛事提供了明确看点，具体队伍组合以抽签结果为准。",
+          "highlights": [
+            "共有12支队伍参加VCT China 2027 Kickoff",
+            "赛事将于1月进行"
+          ],
+          "sources": [
+            {
+              "name": "Sheep Esports",
+              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbDJzNGJpODd1WjJoX0NBNmY3Z3BhejdybkVMMEJPU1ljdzN4ejZUd2dNS1NuVGZKaENudkdkRmNzaFdxaVZjZVlxZnZvSWI3Um5KcGVPbGJHaHZUNkRPbjhXXzQxUzg3d19xRmNETTVaMDlRb25BdjZXSmJMWFFCZldTYy0waU0?oc=5",
+              "lang": "EN"
+            },
+            {
+              "name": "VLR.gg",
+              "url": "https://www.vlr.gg/804985/vct-china-kickoff-opening-matches-drawn",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "转会与阵容",
+          "title": "消息称oonzmlp将加入KIWOOM DRX",
+          "summary": "据Sheep Esports消息，oonzmlp预计将在下一次VCT Pacific资格赛前加入KIWOOM DRX。目前该信息属于消息源披露，候选内容未提供官宣或更多阵容细节，后续仍需关注战队确认。",
+          "highlights": [
+            "消息称oonzmlp将加入KIWOOM DRX",
+            "时间节点指向下一次VCT Pacific资格赛前"
+          ],
+          "sources": [
+            {
+              "name": "Sheep Esports",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZnE5RmpmNGRfeEpuekh6NnFaZHQ4VXlELW93RkExb05lMlp0OWdpcjZ3VmxSaTZQNG1FMDQxTm1SRGRpMmNrVkxtMmtDNmJhdWliM052dGxOS0JLNG8wNlotUUxDT18tT3JETWlRUmEzZHlCU2VJdTJHcFlJUjZWVWhOZjBLNWJCWXlSMi1ONVk2VnRJczJHRzVJdC0xYS1kQWpmeW9SQko0U2laX184Zg?oc=5",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "转会与阵容",
+          "title": "Weibo Gaming完成VCT China 2027阵容",
+          "summary": "Sheep Esports报道称，Weibo Gaming已完成VCT China 2027赛季阵容。候选资讯没有列出具体选手名单或其他阵容变动信息，因此本条仅确认阵容完成这一动态，具体配置仍以完整名单为准。",
+          "highlights": [
+            "Weibo Gaming完成VCT China 2027阵容",
+            "来源未提供具体选手名单"
+          ],
+          "sources": [
+            {
+              "name": "Sheep Esports",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOX2h3MVBRb0xMX25JczgyczBmZ0g1azR2VjJxVEViZzRjVWh5d2R4YmhYVDA0eWtzR3h5QUktWHM2QTlMWHlWMTE0cWhTRjRoQlo4Vzk0ZjlDT004ckRBMEJfc1AyRjVMOElJSGp4blNjb2luQ2RwX0tZUi0waURiaXNDSGFmc2lHalBKWmRranh4X3o0QzF3?oc=5",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "转会与阵容",
+          "title": "GAM Esports公布VCT Pacific 2027阵容",
+          "summary": "GAM Esports公布VCT Pacific 2027阵容，相关报道列出Mihlog、gin、K1LLERS和Suka等选手，并称最终五人名单将在Pacific确定。该阵容消息为越南战队备战新赛季提供了最新进展。",
+          "highlights": [
+            "公布名单包括Mihlog、gin、K1LLERS和Suka",
+            "报道提到最终五人名单将在Pacific确定"
+          ],
+          "sources": [
+            {
+              "name": "Sheep Esports",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN05GWFV0T216MzhXVEJGd1B5MWl1emNOZnBuY2o4emtjTXNqUzNDNzZLTFpxdk5WdWFjd1A5a3B6U0xfZWZCd3FQT05oWWRObHRPMmtDdDNPOExSMjV5eC1JLXVtUy10V1ZPQTN0bkhRTmZwN2JkUnJLazBYVEFBdWpzVVdXYkJQbXZMNFZtM1BCX1R2U0N4TQ?oc=5",
+              "lang": "EN"
+            },
+            {
+              "name": "VLR.gg",
+              "url": "https://www.vlr.gg/804955/gam-completes-roster-with-mihlog-gin-k1llers-suka",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "赛事战报",
+          "title": "EMEA Kickoff公开预选赛队伍晋级动态",
+          "summary": "EMEA Kickoff公开预选赛回顾提及Barça、Mandatory、Galatasaray和Mix My Miks加入Kickoff阵容。候选信息未提供具体赛果或比分，值得关注的是这些队伍通过公开预选赛获得了进入Kickoff阶段的机会。",
+          "highlights": [
+            "报道提及Barça、Mandatory、Galatasaray和Mix My Miks",
+            "候选内容未提供具体比分"
+          ],
+          "sources": [
+            {
+              "name": "VLR.gg",
+              "url": "https://www.vlr.gg/805237/emea-kickoff-oq-recap-bar-a-mandatory-galatasaray-and-mix-my-miks",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "赛事战报",
+          "title": "China Kickoff公开预选赛队伍晋级",
+          "summary": "China Kickoff公开预选赛回顾提及Any Questions Gaming和A Team。候选资讯没有提供比赛过程、比分或晋级轮次等细节，现阶段可确认的是两支队伍出现在该阶段预选赛回顾中。",
+          "highlights": [
+            "报道提及Any Questions Gaming和A Team",
+            "候选内容未提供比分及晋级轮次"
+          ],
+          "sources": [
+            {
+              "name": "VLR.gg",
+              "url": "https://www.vlr.gg/805198/china-kickoff-oq-recap-any-questions-gaming-and-a-team",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "赛事战报",
+          "title": "Americas Kickoff公开预选赛队伍动态",
+          "summary": "Americas Kickoff公开预选赛回顾提及SRB、2G、9z和YFP，并关注各队通往Kickoff的历程。候选摘要没有列出具体赛果或晋级过程，相关队伍的预选赛表现是本条主要看点。",
+          "highlights": [
+            "报道提及SRB、2G、9z和YFP",
+            "内容聚焦各队通往Kickoff的历程"
+          ],
+          "sources": [
+            {
+              "name": "VLR.gg",
+              "url": "https://www.vlr.gg/805146/americas-kickoff-oq-recap-srb-2g-9z-and-yfp",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "赛事战报",
+          "title": "Pacific Kickoff公开预选赛队伍确定",
+          "summary": "Pacific Kickoff公开预选赛回顾提及VARREL、QT DIG∞、Xipto和Sharper，称这四支非合作队伍将参加Pacific Kickoff。候选信息未给出具体赛果，重点在于公开预选赛队伍进入赛事阶段的动态。",
+          "highlights": [
+            "报道提及VARREL、QT DIG∞、Xipto和Sharper",
+            "四支非合作队伍将参加Pacific Kickoff"
+          ],
+          "sources": [
+            {
+              "name": "VLR.gg",
+              "url": "https://www.vlr.gg/805112/pacific-kickoff-oq-recap-varrel-qt-dig-xipto-sharper",
+              "lang": "EN"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
