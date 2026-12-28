@@ -1,0 +1,359 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29 07:34",
+  "channels": [
+    {
+      "id": "ai",
+      "name": "AI 与科技前沿",
+      "icon": "🤖",
+      "scanned_count": 23,
+      "top3": [
+        "Gemini新增密码分析安全护栏",
+        "MiniMax公开Bunny并行任务架构",
+        "美国芯片出口管制法案引发争议"
+      ],
+      "items": [
+        {
+          "category": "行业与商业",
+          "title": "美国芯片出口管制法案引发政府内部争议",
+          "summary": "特朗普表示不会签署限制中国获取先进AI芯片的出口管制法案，但会让其成为法律；其代表还警告法案可能加剧台海风险，相关政策将影响中美科技关系。",
+          "highlights": [
+            "特朗普称法案会严重损害美国与中国的关系",
+            "相关警告称芯片出口管制可能引发严重地缘政治后果"
+          ],
+          "sources": [
+            {
+              "name": "The Verge AI",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+              "lang": "EN"
+            },
+            {
+              "name": "TechCrunch AI",
+              "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "模型发布",
+          "title": "Google为Gemini增加密码分析安全护栏",
+          "summary": "Google表示将为Gemini加入专门的密码分析安全护栏，限制模型执行可能削弱密码学安全的任务。此举体现了前沿模型在能力开放与安全风险控制之间的取舍。",
+          "highlights": [
+            "护栏针对模型的密码分析能力",
+            "Google将其定位为防止密码学安全被削弱的安全措施"
+          ],
+          "sources": [
+            {
+              "name": "TechCrunch AI",
+              "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+              "lang": "EN"
+            },
+            {
+              "name": "Google DeepMind",
+              "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "开源与工具",
+          "title": "JiuwenRouter在模型路由评测中取得双榜第一",
+          "summary": "openJiuwen的JiuwenRouter在模型路由相关评测中拿下双榜第一，主打在保持质量的前提下降低调用成本。候选信息显示，其成本节省率最高可达66.5%。",
+          "highlights": [
+            "在模型路由双榜中排名第一",
+            "最高成本节省率为66.5%"
+          ],
+          "sources": [
+            {
+              "name": "量子位",
+              "url": "https://www.qbitai.com/2026/12/519915.html",
+              "lang": "ZH"
+            }
+          ]
+        },
+        {
+          "category": "模型发布",
+          "title": "MiniMax公开AI管家Bunny底层架构",
+          "summary": "MiniMax公开AI管家Bunny的底层架构，支持通过一条可持续数月的主对话统筹任务，最多同时推进20项独立任务。其核心看点是长期上下文与并行任务管理。",
+          "highlights": [
+            "一条主对话可持续数月",
+            "最多同时推进20项独立任务"
+          ],
+          "sources": [
+            {
+              "name": "量子位",
+              "url": "https://www.qbitai.com/2026/12/519897.html",
+              "lang": "ZH"
+            }
+          ]
+        },
+        {
+          "category": "行业与商业",
+          "title": "企业级Token治理开始转向按任务核算",
+          "summary": "腾讯云《企业级Token治理实践指南》指出，部分任务消耗了大部分Token预算，并讨论如何按任务核算AI成本。报告强调，Token用量增长不能直接等同于业务增长，需要结合业务效果评估。",
+          "highlights": [
+            "候选标题称20%的任务消耗80%的Token预算",
+            "指南聚焦任务级成本核算与业务效果平衡"
+          ],
+          "sources": [
+            {
+              "name": "量子位",
+              "url": "https://www.qbitai.com/2026/12/519889.html",
+              "lang": "ZH"
+            }
+          ]
+        },
+        {
+          "category": "深度观察",
+          "title": "OpenAI论文宣称完成BSD猜想完整证明",
+          "summary": "量子位称OpenAI连续发布8篇论文，并宣称完成BSD猜想的完整证明，解题范围超出原版本。现有候选信息呈现的是这一研究主张及其论文发布情况，未提供独立验证细节。",
+          "highlights": [
+            "OpenAI连续发布8篇相关论文",
+            "候选信息称其宣称完成强BSD猜想证明"
+          ],
+          "sources": [
+            {
+              "name": "量子位",
+              "url": "https://www.qbitai.com/2026/12/519877.html",
+              "lang": "ZH"
+            }
+          ]
+        },
+        {
+          "category": "行业与商业",
+          "title": "亚太地区年底面临较高网络安全风险",
+          "summary": "TechCrunch称，2026年末亚太地区网络安全警报升高，疑似使用AI的攻击波及中国支付行业，区域内还发生多起数据泄露事件，数百万人个人信息面临风险。",
+          "highlights": [
+            "疑似AI辅助攻击涉及中国支付行业",
+            "多起数据泄露事件影响数百万人个人信息"
+          ],
+          "sources": [
+            {
+              "name": "TechCrunch AI",
+              "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "深度观察",
+          "title": "Agentic engineering仍处于需要重新审视的阶段",
+          "summary": "Armin Ronacher的年终回顾讨论了当前智能体工程的发展状态及下一步方向。Simon Willison认为，选择暂时远离这轮技术变革的人，其经验和声音仍应参与塑造未来路径。",
+          "highlights": [
+            "回顾聚焦智能体工程的现状与后续发展",
+            "文章强调应听取暂未参与这轮技术变革者的经验"
+          ],
+          "sources": [
+            {
+              "name": "Simon Willison",
+              "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+              "lang": "EN"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dev",
+      "name": "开源与开发者生态",
+      "icon": "🛠️",
+      "scanned_count": 28,
+      "top3": [
+        "GitHub分享DNS架构重构，聚焦简化系统与提升韧性",
+        "设备检查项目引发关注，相关HN讨论获460分",
+        "Stem Fission亮相，可分离人声、鼓、贝斯等音轨"
+      ],
+      "items": [
+        {
+          "category": "工程实践",
+          "title": "GitHub分享DNS架构重构，聚焦故障定位与系统韧性",
+          "summary": "GitHub工程博客介绍其DNS架构重构，目标是构建更简单、更具韧性的系统。文章从内部DNS查询失败后难以定位根因的问题切入，涉及解析器、权威DNS服务器及记录同步系统，呈现基础设施排障中的多组件依赖问题。",
+          "highlights": [
+            "重构目标包括简化DNS架构与提升系统韧性",
+            "故障定位涉及解析器、权威DNS服务器和记录同步系统"
+          ],
+          "sources": [
+            {
+              "name": "The GitHub Blog",
+              "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "工具与平台",
+          "title": "Umber-Finch-check设备检查项目引发HN讨论",
+          "summary": "GitHub项目Umber-Finch-check以检查设备是否运行过其标题所称的“Claude木马”为主题，在Hacker News获得460分、152条评论。候选信息集中于项目入口与社区反馈，未提供检测机制、适用平台或事件技术细节。",
+          "highlights": [
+            "项目托管于GitHub，路径为LayoutXML/Umber-Finch-check",
+            "Hacker News相关条目获得460分、152条评论"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News",
+              "url": "https://github.com/LayoutXML/Umber-Finch-check",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "工具与平台",
+          "title": "Stem Fission音乐音源分离模型亮相Show HN",
+          "summary": "Stem Fission团队负责人在Show HN介绍这款新音乐音源分离模型，可将歌曲中的人声、鼓、贝斯及其他乐器分离出来。介绍同时提及Meta此前发布的Demucs，并明确说明两者由不同团队开发。",
+          "highlights": [
+            "支持分离人声、鼓、贝斯及其他乐器",
+            "发布介绍由团队负责人撰写，并说明其与Demucs开发团队不同"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News",
+              "url": "https://github.com/facebookresearch/stem-fission",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "工程实践",
+          "title": "以静态nginx承载386个零依赖浏览器交互页面",
+          "summary": "作者分享12月构建的两个静态站点。NoriBench包含262个物理、数学、概率与算法交互沙盒，另有100主题图谱。NoriSynth提供124个乐器及音频工具，两站合计386个交互页面，采用HTML、CSS和原生JavaScript。",
+          "highlights": [
+            "两个站点共386个交互页面，由静态nginx承载",
+            "实现未使用框架、打包器或数据库"
+          ],
+          "sources": [
+            {
+              "name": "DEV Community",
+              "url": "https://dev.to/noribench/building-386-zero-dependency-browser-sandboxes-and-synths-on-static-nginx-2jpb",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "工程实践",
+          "title": "Claude Code任务持久化的四种存放方式比较",
+          "summary": "文章围绕Claude Code任务清单的跨会话保存展开，指出所引文档仅保证任务在上下文压缩后保留。作者比较具名任务清单、仓库文件、GitHub Issues及osFoundry等待办应用，讨论长期留存与多人可见的需求。",
+          "highlights": [
+            "文章引用的文档于2026年12月25日查阅，仅保证上下文压缩后保留任务",
+            "比较具名清单、仓库文件、GitHub Issues和待办应用四类存放位置"
+          ],
+          "sources": [
+            {
+              "name": "DEV Community",
+              "url": "https://dev.to/bbt-zh/claude-code-de-dai-ban-qing-dan-hui-sui-gong-zuo-jie-duan-xiao-shi-ren-wu-ke-yi-fang-de-si-ge-di-fang-bao-gua-osfoundry-3f6d",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "开源项目",
+          "title": "HelloGitHub第129期收录40个项目",
+          "summary": "HelloGitHub发布第129期，汇集40个项目，覆盖多种编程语言及人工智能、Skills等类别。其中Go与人工智能各5个，JavaScript、Python与Skills各4个，Rust与Swift各3个，提供跨语言项目浏览入口。",
+          "highlights": [
+            "本期共收录40个项目，涵盖C、C#、C++、Go等语言",
+            "Go与人工智能类别各含5个项目，Skills类别含4个项目"
+          ],
+          "sources": [
+            {
+              "name": "HelloGitHub",
+              "url": "https://hellogithub.com/periodical/volume/129",
+              "lang": "ZH"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "valorant",
+      "name": "无畏契约职业赛事",
+      "icon": "🎯",
+      "scanned_count": 16,
+      "top3": [
+        "WBG在VCT CN 2027赛季前签下BABYBAY",
+        "消息称BeYN将重返Kiwoom DRX征战2027赛季",
+        "NOA引入Klaus，k1Ng出任助理教练"
+      ],
+      "items": [
+        {
+          "category": "转会与阵容",
+          "title": "WBG签下BABYBAY，备战VCT CN 2027",
+          "summary": "VALO2ASIA报道，Weibo Gaming在VCT CN 2027赛季前签下BABYBAY。这笔转会明确了BABYBAY的新队伍去向，也是WBG面向新赛季的一项人员调整，关注点在于其加盟后的阵容安排。",
+          "highlights": [
+            "Weibo Gaming签下BABYBAY",
+            "签约发生在VCT CN 2027赛季之前"
+          ],
+          "sources": [
+            {
+              "name": "VALO2ASIA",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4aEJWemg0RWY1dEpxNUFhU3E5OWdROGpMZkcxamZ1Y253OGNyNkJrLTlFNGJ2bG1jUEFlZkgtRzBfcTdBWkdGN1hHcDBrQ0tWUHdiYW9XUlZ5QTdDNXZtOFBva3BCd2hORVd4RHN2azUxZHIwejRpbXd5WXVfQQ?oc=5",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "转会与阵容",
+          "title": "消息称BeYN将于2027赛季重返Kiwoom DRX",
+          "summary": "Sheep Esports援引消息人士称，BeYN预计将在2027年无畏契约赛季重返Kiwoom DRX。报道指向的是一次回归，涉及BeYN的新赛季去向与DRX的人员安排，目前应按转会消息看待。",
+          "highlights": [
+            "消息称BeYN将重返Kiwoom DRX",
+            "报道所指时间为2027赛季，消息来自知情人士"
+          ],
+          "sources": [
+            {
+              "name": "Sheep Esports",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVXRHdnBDN1k4QmRUYUxpS0laLVdSVUpScW9sZjZYOUc3Ynp5N3RNRUlrSThUWFVseG96Ulo5d1h5SWQtSDNQQlVXUkNNN2R4LTNXTWNrNUduZ1RJRTlQODktOXI3cElMcG5rd0FXTks5NmtqUzlmWXVhSFAzNHVOanZ5RE5TU0Q3MXE5YXJlUnNmVVZKUDBuckZkRnZCaUQzcFhsWVBFS2hFa2paSmc?oc=5",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "转会与阵容",
+          "title": "NOA引入前VARREL选手Klaus，k1Ng出任助理教练",
+          "summary": "VALO2ASIA报道，NOA引入前VARREL选手Klaus，同时迎来担任助理教练的k1Ng。本次人员变动同时涉及选手阵容与教练组，Klaus的前队经历及k1Ng的执教职务均在报道标题中得到明确。",
+          "highlights": [
+            "Klaus加盟NOA，此前效力于VARREL",
+            "k1Ng加入NOA担任助理教练"
+          ],
+          "sources": [
+            {
+              "name": "VALO2ASIA",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTW4xa3h0MW1LY0drTTlzV0Q3Q1JxRjZ1SUp3MzN1ckpLNDNSenlNUG53a2l1cC04Y0NqbUpyS0IxczdBWVhpc25yUlBwV01DTVlqdy1GYWl6QV95V0JwSXpLbXhjNXhmeEo3TXg2cnhNWHN5eEtSVzlCX19DLUpQOC1nM3JFdmtNaVdKY0FoTHRpRktEeU1NVQ?oc=5",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "转会与阵容",
+          "title": "PCIFIC Esports与大部分阵容成员分道扬镳，Gloomy留队",
+          "summary": "Sheep Esports报道，PCIFIC Esports与现有阵容中的大部分成员分道扬镳，Gloomy继续留队。此次变动涉及队内多数成员，人员调整范围较大，Gloomy是报道中明确提及的留队选手。",
+          "highlights": [
+            "PCIFIC Esports与大部分阵容成员分道扬镳",
+            "Gloomy继续留队"
+          ],
+          "sources": [
+            {
+              "name": "Sheep Esports",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMS1mZlJxWkp4RDFYTF9lQ2w0MTQ4MGQzSllYMDMzcXgwc2tGZm1faGlwM2VLR3ppWTBYV19XY3dIQnprbW85djNzZU5JYlpHRjFZYWdrZjlxcEJuVElPTEFwdS1la1FueDczaXVPMlJhMDBNQmNFeTRtWUk5RGhzM2tESHdTZDkxZW11RHNKdTNOYW5TX2tBWHRmVXlWM2JRMWRyWnRhTEx1RmM?oc=5",
+              "lang": "EN"
+            }
+          ]
+        },
+        {
+          "category": "战队与选手",
+          "title": "G2无畏契约女队曾险些解散，mimi一周内挽救战队",
+          "summary": "虎扑体育网报道，G2无畏契约女队曾面临解散危机，选手mimi在一周内挽救战队。这则消息涉及职业队伍的存续状况与选手在其中发挥的作用，报道焦点是mimi在短时间内帮助队伍渡过危机。",
+          "highlights": [
+            "G2无畏契约女队曾险些解散",
+            "报道指出mimi在一周内挽救战队"
+          ],
+          "sources": [
+            {
+              "name": "虎扑体育网",
+              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9BYzRJSlBTVFRRYXFuU3JSQ3dqTGlVeDZTYTlZQzdBODRudXBtbWJYYmJIcm43emJpYXNET2tCc0tGRlotbXZHYWNzUQ?oc=5",
+              "lang": "ZH"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
